@@ -1,0 +1,12 @@
+
+# tipo(escopo): descrição curta em português
+# Exemplo: fix(site): corrige o link do guia de instalação
+#
+# Tipos: feat, fix, docs, style, refactor, test, chore
+# Escopos sugeridos: site, extensao, filtros, guia, readme, release
+#
+# Deixe uma linha em branco antes do corpo.
+# Explique a motivação e o impacto, se necessário.
+# Para mudanças incompatíveis, use ! após o escopo e descreva a migração.
+#
+# Refs: #123
